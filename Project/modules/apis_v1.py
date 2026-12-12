@@ -35,7 +35,7 @@ def api(path, version=None, methods=None):
 
 @on('project.import.return')
 def set_up_routes(*_, **__):
-    app = Context.get_current_context().flask_app
+    app = getattr(Context.get_current_context(), "flask_app", None)
     if not app:
         return
     exist_endpoints = app.view_functions.keys()
