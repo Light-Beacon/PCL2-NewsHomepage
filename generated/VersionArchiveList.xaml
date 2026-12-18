@@ -19,7 +19,7 @@ xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
 		Logo="https://image.bugjump.net/news/minecraft/updates/DeepFreeze.png"
 		Title="至深寒意 | 26.4"
 		Info="更新了冰风洞穴、冰晶、冰锥、脆冰、浮冰砖、雪砖、方解石系列方块，新物品冰球和冰冻药水、新僵尸变种冻尸、新状态效果冰冻"
-		EventData="https://mcnews.meloong.com/versions/list/wilderness_bound.json"
+		EventData="https://mcnews.meloong.com/versions/list/deep_freeze.json"
 	/>
     <local:MyListItem Margin="0,2" ToolTip="点击查看该版本更新日志列表" LogoScale="1" EventType="打开帮助" Type="Clickable"
 		Logo="https://image.bugjump.net/news/minecraft/updates/WildernessBound.png"
@@ -134,8 +134,8 @@ xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
 </local:MyCard><local:MyCard Margin="0,2,0,10">
 <Grid Margin="10,6">
     <StackPanel VerticalAlignment="Center" Orientation="Horizontal" HorizontalAlignment="Left" Margin="-4,0,0,0">
-    <local:MyIconTextButton HorizontalAlignment="Left" Text="da1a9e3" ToolTip="当前 Commit 版本" EventType="打开网页"
-    EventData="https://github.com/Light-Beacon/PCL2-NewsHomepage/tree/da1a9e3443e75e8e82ea97d966314066b5bce67c"
+    <local:MyIconTextButton HorizontalAlignment="Left" Text="c7b786f" ToolTip="当前 Commit 版本" EventType="打开网页"
+    EventData="https://github.com/Light-Beacon/PCL2-NewsHomepage/tree/c7b786f3a1a778770c0641cc2ed298170d131376"
     LogoScale="1.1" Logo="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z" />
     </StackPanel>
     <StackPanel VerticalAlignment="Center" Orientation="Horizontal" HorizontalAlignment="Right" Margin="-4,0,0,0">
