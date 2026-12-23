@@ -11,17 +11,31 @@ xmlns:local="clr-namespace:PCL;assembly=Plain Craft Launcher 2">
 <Style TargetType="TextBlock"><Setter Property="TextWrapping" Value="Wrap"/><Setter Property="HorizontalAlignment" Value="Left"/><Setter Property="FontSize" Value="14"/><Setter Property="Foreground" Value="{DynamicResource ColorBrush1}"/></Style>
 <Style TargetType="FlowDocument"><Setter Property="FontFamily" Value="Microsoft YaHei UI"/><Setter Property="FontSize" Value="14"/><Setter Property="TextAlignment" Value="Left"/><Setter Property="Foreground" Value="{DynamicResource ColorBrush1}"/></Style>
 <Style TargetType="FlowDocumentScrollViewer"><Setter Property="IsSelectionEnabled" Value="False"/><Setter Property="VerticalScrollBarVisibility" Value="Hidden"/><Setter Property="Margin" Value="0"/></Style>
-<Style x:Key="Card" TargetType="local:MyCard"><Setter Property="Margin" Value="0,5"/></Style>
 <Style x:Key="ContentStack" TargetType="StackPanel"><Setter Property="Margin" Value="20,40,20,20"/></Style>
+<Style x:Key="Lp" TargetType="Paragraph"><Setter Property="LineHeight" Value="16"/><Setter Property="TextIndent" Value="0"/></Style>
+<Style x:Key="Card" TargetType="local:MyCard"><Setter Property="Margin" Value="0,5"/></Style>
+<Style x:Key="H2" TargetType="Paragraph"><Setter Property="FontSize" Value="22"/><Setter Property="Margin" Value="0,10,0,5"/><Setter Property="FontWeight" Value="Bold"/><Setter Property="Foreground" Value="{DynamicResource ColorBrush3}"/></Style>
 
 </StackPanel.Resources>
 <local:MyCard Title="最新正式版 - 26.4.1" CanSwap="True" IsSwaped="false" Style="{StaticResource Card}" >
 <StackPanel Style="{StaticResource ContentStack}">
 <FlowDocumentScrollViewer >
 <FlowDocument>
-
+<Paragraph>今日天气预报：地下再也不会下雨啦！我们发布了 Java 版 26.4.1，以解决 Deep Freeze 发布后发现的问题，包括游戏崩溃、Realms 问题，以及本不该下在地下的阵雨。</Paragraph><Paragraph>祝你挖矿愉快，这回能干爽一点啦！</Paragraph><Paragraph Style="{StaticResource H2}">更改</Paragraph><List>
+<ListItem><Paragraph Style="{StaticResource Lp}">修复了在某些图形设备上发生的崩溃</Paragraph></ListItem>
+<ListItem><Paragraph Style="{StaticResource Lp}">现在可以将超过 5 GB 的世界上传至 Realms</Paragraph></ListItem>
+<ListItem><Paragraph Style="{StaticResource Lp}">修复了 Realms 世界无法正常重置的问题</Paragraph></ListItem>
+<ListItem><Paragraph Style="{StaticResource Lp}">应用各种效果后，视野（FOV）的上限现在为 135</Paragraph></ListItem>
+</List><Paragraph Style="{StaticResource H2}">26.4.1 修复的漏洞</Paragraph><List>
+<ListItem><Paragraph Style="{StaticResource Lp}"><Underline><local:MyTextButton Margin="0,0,0,-3" EventType="打开网页" EventData="https://bugs.mojang.com/browse/MC-313856">MC-313856</local:MyTextButton></Underline> - 从旧版本升级的世界中，洞穴里会下雨</Paragraph></ListItem>
+<ListItem><Paragraph Style="{StaticResource Lp}"><Underline><local:MyTextButton Margin="0,0,0,-3" EventType="打开网页" EventData="https://bugs.mojang.com/browse/MC-313891">MC-313891</local:MyTextButton></Underline> - 实体在某些系统上不可见</Paragraph></ListItem>
+<ListItem><Paragraph Style="{StaticResource Lp}"><Underline><local:MyTextButton Margin="0,0,0,-3" EventType="打开网页" EventData="https://bugs.mojang.com/browse/MC-313903">MC-313903</local:MyTextButton></Underline> - 视野足够大时，穿着带有灵魂疾行魔咒的靴子，贴着墙在灵魂土上疾跑，会显示窒息遮罩</Paragraph></ListItem>
+<ListItem><Paragraph Style="{StaticResource Lp}"><Underline><local:MyTextButton Margin="0,0,0,-3" EventType="打开网页" EventData="https://bugs.mojang.com/browse/MC-313913">MC-313913</local:MyTextButton></Underline> - 敌对生物不再在旧版本生成的区块中自然生成</Paragraph></ListItem>
+<ListItem><Paragraph Style="{StaticResource Lp}"><Underline><local:MyTextButton Margin="0,0,0,-3" EventType="打开网页" EventData="https://bugs.mojang.com/browse/MC-313926">MC-313926</local:MyTextButton></Underline> - 某些系统会持续渲染随机闪烁的几何图形</Paragraph></ListItem>
+<ListItem><Paragraph Style="{StaticResource Lp}"><Underline><local:MyTextButton Margin="0,0,0,-3" EventType="打开网页" EventData="https://bugs.mojang.com/browse/MC-314020">MC-314020</local:MyTextButton></Underline> - 旧版本生成的地形在地图上显示为灰色</Paragraph></ListItem>
+</List>
 </FlowDocument>
-</FlowDocumentScrollViewer><local:MyLoading Margin="0,8" Text="翻译施工中"/>
+</FlowDocumentScrollViewer>
 </StackPanel>
 </local:MyCard><local:MyCard Margin="0,10,0,14">
 <Border BorderBrush="{DynamicResource ColorBrush3}" Margin="-0.6" CornerRadius="5" BorderThickness="0,0,0,4">
